@@ -1,0 +1,12 @@
+node_modules
+dist
+build
+.DS_Store
+coverage
+*.log
+
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*
+**/.turbo
